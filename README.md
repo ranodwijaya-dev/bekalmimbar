@@ -2,10 +2,10 @@
 
 Siapkan Ilmu, Tebarkan Kebaikan.
 
-Pratinjau antarmuka dengan tiga layanan: Khutbah Jumat, Materi Kajian, Materi Kultum. Formulir berjalan secara lokal di browser untuk simulasi; tidak mengirim atau menyimpan data pengguna ke server.
+Website: https://ranodwijaya-dev.github.io/bekalmimbar/
 
-## Hosting
-Aktifkan Settings > Pages > Deploy from a branch > main > /(root) > Save. Alamat proyek setelah Pages aktif: https://ranodwijaya-dev.github.io/bekalmimbar/.
+## Beta v0.5: ChatGPT mandiri
+Tiga layanan: Khutbah Jumat, Materi Kajian dan Materi Kultum. Formulir menghasilkan instruksi berdasarkan ringkasan SOP publik. Salin instruksi, buka ChatGPT, tempel dan murajaah hasilnya. Tidak ada panggilan API, biaya API BekalMimbar, atau pengiriman otomatis dari halaman ini. Riwayat hanya sementara di memori browser. Fitur koleksi pribadi permanen, login, ekspor dan arsip otomatis belum aktif.
 
-## Backend
-Google Apps Script, autentikasi Google, API Gemini, pemeriksaan dalil, database, dan ekspor dokumen masih dalam tahap pengujian dan tidak terhubung dengan halaman ini. Jangan menyimpan API key, token OAuth, database pengguna, atau kode konfigurasi privat di repository publik ini. Jangan mempromosikan pratinjau sebagai layanan produksi.
+## Backend privat
+OpenAI API direncanakan sebagai mesin utama. Kode backend, SOP asli, database, dan konfigurasi disimpan terpisah dari repository publik. Jangan memasukkan API key, token, data pengguna atau konfigurasi privat di sini. Pencocokan bank dalil tidak menggantikan verifikasi sumber dan konteks oleh manusia. Tidak ada aktivasi billing dari repository ini.
